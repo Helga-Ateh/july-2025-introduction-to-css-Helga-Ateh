@@ -1,0 +1,195 @@
+.{
+    padding: 0;
+    width: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 10px;
+    padding: 10px;
+    height: 200vh;
+    background-image: url("rethink.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #222;
+    padding: 10px 40px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 94%;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.nav img{
+    border-radius: 50%;
+    margin-left: 10px;
+}
+.nav ul{
+    display: inline-flex;
+    position: relative;
+    word-spacing: 100px;
+    gap: 40px;
+}
+.nav ul li{
+    word-spacing: 100px;
+    list-style: none;
+    text-align: center;
+    row-gap: 100px;
+    justify-content: space-between;
+}
+.nav ul a{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    list-style: none;
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 500;
+    justify-content: space-between;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+.nav ul li a:hover {
+    color: #ff7b00;
+    border-bottom: 2px solid #ff7b00;
+}
+.nav h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+    color: black;
+}
+.nav h1 span{
+    color: #ff7b00;
+}
+.container h2 span{
+    color: #ff7b00;
+}
+
+.container{
+    display: flex;
+    width: 100%;
+}
+.left{
+    width: 50%;
+    padding: 150px;
+    justify-content: center;
+    justify-items: center;
+}
+.right{
+    width: 50%;
+    padding: 100px 0px 0px;
+}
+.right img{
+    border-radius: 100px;
+    border: 10px solid white;
+}
+.works{
+    background-color: #ff7b00;
+    border: 1px solid #ff7b00;
+    border-radius: 10px;
+    justify-items: center;
+    align-content: center;
+    width: 15rem;
+}
+.works a{
+    text-decoration: none;
+    color: black;
+}
+.works a:hover {
+    color: red;
+    border-bottom: 2px solid #ff7b00;
+}
+.work{
+    background-color: #ff7b00;
+    border: 1px solid #ff7b00;
+    border-radius: 10px;
+    justify-items: center;
+    align-content: center;
+    margin-left: 100px;
+    width: 15rem;
+}
+.work a{
+    text-decoration: none;
+    color: black;
+}
+.work a:hover {
+    color: red;
+    border-bottom: 2px solid #ff7b00;
+}
+.review{
+    background-color: black;
+    color: #ff7b00;
+    border: 1px solid black;
+    border-radius: 10px;
+    justify-items: center;
+    width: 15rem;
+}
+.review a{
+    text-decoration: none;
+    color:orange;
+}
+.review a:hover {
+    color: red;
+    border-bottom: 2px solid #ff7b00;
+}
+
+.skills{
+    display: grid;
+    grid-template-columns: 200px 200px 200px;
+    align-items: center;
+    align-content: center;
+    justify-items: center;
+}
+.skill1{
+    margin-left: 2px;
+    border:2px solid white;
+    box-shadow: whitesmoke;
+    border-radius: 10px;
+}
+.skill2{
+    margin-left: 2px;
+    border:2px solid white;
+    box-shadow: whitesmoke;
+    border-radius: 10px;
+}
+.skill3{
+    margin-left: 2px;
+    border:2px solid white;
+    box-shadow: whitesmoke;
+    border-radius: 10px;
+}
+.contact{
+    display: flex;
+    width: 100%;
+}
+.rights{
+    width: 50%;
+    padding-top: 120px;
+    line-height: 30px;
+}
+.lefts{
+    width: 50%;
+    padding-top: 50px;
+}
+.submit{
+    border: orangered;
+    color: black;
+    background-color:orangered;
+    height: 25px;
+    border-radius: 10px;
+}
+footer{
+    padding-top: 4rem;
+    text-align: center;
+    align-self: center;
+    align-content: center;
+    align-items: center;
+}
